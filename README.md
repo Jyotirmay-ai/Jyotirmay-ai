@@ -1,90 +1,41 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jyotirmay Biswas</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=jyotirmay-ai&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jyotirmay-ai's GitHub Streak"  />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jyotirmay-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Jyotirmay Biswas, @jyotirmay-ai" /></picture></a>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="Jyotirmay Biswas's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's Activity Graph" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-about?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-about?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="100%" alt="About Jyotirmay Biswas" /></picture>
 </p>
 
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> 
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-stats?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-stats?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="49%" alt="GitHub stats: commits, pull requests, issues, stars and repositories" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-langs?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-langs?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="49%" alt="Most used languages" /></picture>
 </p>
 
-> ## Frontend
 <p align="center">
-  <!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />  -->
-  <!-- <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />  -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> 
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-streak?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-streak?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="100%" alt="Contribution graph with current and longest streak" /></picture>
 </p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
 <p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> 
-<!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /> -->
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-projects?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-projects?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="100%" alt="Projects" /></picture>
 </p>
 
-> ## DevOps & Cloud
 <p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> 
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> 
-<!-- <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />  -->
-<!-- <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /> -->
+<a href="https://github.com/Jyotirmay-ai/india-runs-AI-ML-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=0&r=india-runs-AI-ML-Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=0&r=india-runs-AI-ML-Project&mode=dark&v=2026-11-11" width="49%" alt="india-runs-AI-ML-Project" /></picture></a>
+<a href="https://github.com/Jyotirmay-ai/MyAI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=1&r=MyAI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=1&r=MyAI&mode=dark&v=2026-11-11" width="49%" alt="MyAI" /></picture></a>
 </p>
 
-> ## Tools
 <p align="center">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> 
-<img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antigravity/antigravity-original.svg" alt="Antigravity" width="48" height="48" style="margin: 4px;" />
+<a href="https://github.com/Jyotirmay-ai/Onion-Chat-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=2&r=Onion-Chat-Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=2&r=Onion-Chat-Project&mode=dark&v=2026-11-11" width="49%" alt="Onion-Chat-Project: Its a hybrid secure messaging application. It combines the anonymity of the Tor Network with the accessibility of the clear web. Messages are encrypted in the browser, routed through a blind relay, and exist only in RAM. Once the session ends, the data vanishes." /></picture></a>
+<a href="https://github.com/Jyotirmay-ai/Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=3&r=Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=jyotirmay-ai&i=3&r=Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Portfolio: My Portfolio &amp; Interactive Resume  (Aspiring AI Engineer &amp; Data Scientist)." /></picture></a>
 </p>
 
-## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/jyotirmay-biswas" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="45" height="45" style="margin: 4px;"/>
-  </a> 
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Jyotirmay%20Biswas" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="45" height="45" style="margin: 4px;"/>
-  </a>
+<a href="https://github.com/jyotirmay-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=jyotirmay-ai&title=GitHub&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-link?username=jyotirmay-ai&title=GitHub&mode=dark&v=2026-11-11" width="23%" alt="GitHub" /></picture></a>
+<a href="https://www.gitskins.com/jyotirmay-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=jyotirmay-ai&title=GitSkins&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-link?username=jyotirmay-ai&title=GitSkins&mode=dark&v=2026-11-11" width="23%" alt="GitSkins" /></picture></a>
 </p>
 
-
-<div align="center">
-  <!---->
-</div>
-
 <p align="center">
-  <sub>
-    Jyotirmay Biswas 
-  </sub>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-footer?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-footer?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: Everything up-to-date" /></picture>
 </p>
+
+<p align="center"><sub>Made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jyotirmay-ai">GitSkins</a></sub></p>

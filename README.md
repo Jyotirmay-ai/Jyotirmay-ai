@@ -38,4 +38,4 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-footer?username=jyotirmay-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-footer?username=jyotirmay-ai&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: Everything up-to-date" /></picture>
 </p>
 
-<p align="center"><sub>Made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jyotirmay-ai">GitSkins</a></sub></p>
+<!-- <p align="center"><sub>Made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jyotirmay-ai">GitSkins</a></sub></p> -->

@@ -1,5 +1,9 @@
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jyotirmay-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Jyotirmay Biswas, @jyotirmay-ai" /></picture></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jyotirmay-ai">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=light&v=2026-11-11" />
+      <img src="https://www.gitskins.com/api/section/grid-header?username=jyotirmay-ai&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F132752040%3Fu%3D7a7aebaec8a1dcd87a0ec96874c263e6e843d132%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Jyotirmay Biswas, @jyotirmay-ai" />
+    </picture></a>
 </p>
 
 <p align="center">
